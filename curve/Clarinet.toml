@@ -1,0 +1,11 @@
+[project]
+name = "curve"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.DEX]
+path = "contracts/DEX.clar"
+depends_on = []
